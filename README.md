@@ -1,5 +1,5 @@
 # Hi there, I'm Saitip Songlaeiad 👋
-### Senior Web Developer | Front-End, WordPress & SEO Expert
+### Web Developer | Front-End, WordPress & SEO Expert
 
 I am a Senior Web Developer with over 10 years of experience in end-to-end web development. My expertise lies in crafting high-performance Front-End interfaces and deep WordPress customization. I bridge the gap between creative UI/UX design and technical excellence.
 
@@ -34,6 +34,8 @@ I am a Senior Web Developer with over 10 years of experience in end-to-end web d
 ---
 
 ## 📂 Featured Projects 
+* [Custom Wordpress Theme](https://github.com/sama045/corporate-wp-theme/)
+* [Travel Guide Next.js](https://github.com/sama045/travel-guide-nextjs)
 
 ---
 
