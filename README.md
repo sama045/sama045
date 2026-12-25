@@ -25,13 +25,14 @@ Web Developer with 10+ years of end-to-end web development experience. I build f
 | **Performance & Security** | Core Web Vitals, Speed Optimization, Security Hardening, Site Migration |
 | **Infrastructure** | DNS, Domain, Hosting/Server Operations, SSL |
 | **AI & Marketing** | AI Image & Voice Generation, Affiliate Marketing |
-| **Currently Learning** | React, Next.js, Tailwind CSS 🚧 |
+| **Currently Learning** | Python, Vue.js, React, Next.js, Tailwind CSS 🚧 |
 
 ---
 
 ## 📂 Featured Projects 
-* [Custom Wordpress Theme](https://github.com/sama045/corporate-wp-theme/)
-* [Travel Guide Next.js](https://github.com/sama045/travel-guide-nextjs)
+- [Corporate WordPress Theme](https://github.com/sama045/corporate-wp-theme/) (NexusTech Solutions)
+- [Travel Guide - Next.js](https://github.com/sama045/travel-guide-nextjs)
+- [Gaming & Esports WordPress Theme](https://github.com/sama045/gg-arena-wordpress-theme/) (GG ARENA)
 
 ---
 
